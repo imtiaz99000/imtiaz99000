@@ -42,8 +42,8 @@ The live tracker holds company data, so it stays private. The demo runs the same
 |---|---|---|
 | **Bangladesh mobile market, 2024 to 2026** | Two years of BTRC subscriber data collected, checked and analysed in SQL. The market lost 6.6 million subscriptions in 17 months, then won 5.3 million back. | [Dashboard](https://telecom.imtiazkarim.com/) |
 | **Telco customer churn** | Which customers leave and how early you can tell, answered in SQL. One in five customers, found with five simple rules, holds half of all churn. | [Case study](https://imtiazkarim.com/churn/) |
-| **PDF Squeeze** | Scan, compress and merge PDFs on the phone. Files never leave the device. | [Open tool](https://imtiazkarim.com/tools/pdf-squeeze/) |
-| **PixelShrink** | Resize photos to exact KB, passport sizes for 40+ countries, and AI background removal that runs on the phone. | [Open tool](https://imtiazkarim.com/tools/pixelshrink/) |
+| **PDF Squeeze** | Scan, compress and merge PDFs on the phone. Files never leave the device. | [Open tool](https://imtiazkarim.com/tools/pdf-squeeze/) · [Code](https://github.com/imtiaz99000/pdf-squeeze) |
+| **PixelShrink** | Resize photos to exact KB, passport sizes for 40+ countries, and AI background removal that runs on the phone. | [Open tool](https://imtiazkarim.com/tools/pixelshrink/) · [Code](https://github.com/imtiaz99000/pixel_shrink) |
 
 ---
 
